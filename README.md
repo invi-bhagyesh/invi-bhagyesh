@@ -2,7 +2,7 @@
 <h3 align="center">Undergrad in Mathematics & Computing</h3>
 <hr/> -->
 # Bhagyesh Kumar (@invi-bhagyesh)
-Undergrad in Mathematics & CS, exchange @USTC   
+Mathematics & CS, exchange @USTC   
 [curius?](https://curius.app/bhagyesh-kumar)
 
 ![Nivi and Livi playing fetch in a pixel platformer garden](assets/cat-playground.svg)
