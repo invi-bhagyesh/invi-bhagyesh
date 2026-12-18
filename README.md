@@ -3,9 +3,9 @@
 <hr/> -->
 # Bhagyesh Kumar (@invi-bhagyesh)
 Mathematics & CS, exchange @USTC   
-[curius?](https://curius.app/bhagyesh-kumar)   
-[Math-for-AI-Safety](https://github.com/Math-for-AI-Safety/MAIS)  
-[ValueArena](https://valuearena.github.io/)    
+- [curius?](https://curius.app/bhagyesh-kumar)   
+- [Math-for-AI-Safety](https://github.com/Math-for-AI-Safety/MAIS)  
+- [ValueArena](https://valuearena.github.io/)    
 
 ![Nivi and Livi playing fetch in a pixel platformer garden](assets/cat-playground.svg)
 
